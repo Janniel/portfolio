@@ -199,6 +199,66 @@ export default function Projects() {
 			<div className="container grid grid-cols-1 lg:grid-cols-2 gap-7 px-12">
 				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
 					<iframe
+						src="https://drive.google.com/file/d/1rYkSlknXqrEp9RahYo6jX6x_GfLdRKxE/preview"
+						frameBorder="0"
+						className="w-full aspect-video rounded-t-lg"
+						allow="autoPlay"
+						allowFullScreen
+					></iframe>
+
+					<div className="p-6 bg-my-black rounded-b-lg">
+						<h5 className="text-my-white font-mono md:text-3xl text-sm border-b-2 pb-2">
+							LoveLine Film Promotional Teaser (2026)
+						</h5>
+						<p className="text-my-white md:text-lg text-xs font-mono py-4">
+							Shot on Nikon Z50 II in N-Log.<br></br>
+							Role: Director, DP, Editor, & Additional Sound Design.
+						</p>
+					</div>
+				</div>
+
+				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
+					<iframe
+						src="https://drive.google.com/file/d/1bAYNWUGc1UQn_Uod3XFT8Ur85lcisWGq/preview"
+						frameBorder="0"
+						className="w-full aspect-video rounded-t-lg"
+						allow="autoPlay"
+						allowFullScreen
+					></iframe>
+
+					<div className="p-6 bg-my-black rounded-b-lg">
+						<h5 className="text-my-white font-mono md:text-3xl text-sm border-b-2 pb-2">
+							Camera Experimental Study Reel
+						</h5>
+						<p className="text-my-white md:text-lg text-xs font-mono py-4">
+							Shot on Nikon Z50 II in N-Log.<br></br>
+							Role: Cinematographer, Editor, & Additional Sound Design.
+						</p>
+					</div>
+				</div>
+
+				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
+					<iframe
+						src="https://drive.google.com/file/d/1TGTnxhoQGOeuCmvM3f_ZjmlhS4ozS3fP/preview"
+						frameBorder="0"
+						className="w-full aspect-video rounded-t-lg"
+						allow="autoPlay"
+						allowFullScreen
+					></iframe>
+
+					<div className="p-6 bg-my-black rounded-b-lg">
+						<h5 className="text-my-white font-mono md:text-3xl text-sm border-b-2 pb-2">
+							Siblings Day Promotional Teaser (2026)
+						</h5>
+						<p className="text-my-white md:text-lg text-xs font-mono py-4">
+							Shot on Nikon Z50 II in N-Log.<br></br>
+							Role: Co-Director, Cinematographer, & Editor.
+						</p>
+					</div>
+				</div>
+
+				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
+					<iframe
 						src="https://www.youtube.com/embed/FLBPj2MiNAM?si=z_l_XK3daTdZckyh"
 						frameBorder="0"
 						className="w-full aspect-video rounded-t-lg"
@@ -211,7 +271,7 @@ export default function Projects() {
 						</h5>
 						<p className="text-my-white md:text-lg text-xs font-mono py-4">
 							Highest performing golf sponsored video that I worked on.<br></br>
-							Role: Video Editor | Views: 300k+
+							Role: Video Editor | Views: 400k+
 						</p>
 					</div>
 				</div>
