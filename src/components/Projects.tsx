@@ -199,6 +199,27 @@ export default function Projects() {
 			<div className="container grid grid-cols-1 lg:grid-cols-2 gap-7 px-12">
 				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
 					<iframe
+						src="https://drive.google.com/file/d/1FqHxOR5m53gVUgKR0A3vl7urS0IqrwaH/preview"
+						frameBorder="0"
+						className="w-full aspect-video rounded-t-lg"
+						allow="autoPlay"
+						allowFullScreen
+					></iframe>
+
+					<div className="p-6 bg-my-black rounded-b-lg">
+						<h5 className="text-my-white font-mono md:text-3xl text-sm border-b-2 pb-2">
+							Youth Olympics Event SDE 2026
+						</h5>
+						<p className="text-my-white md:text-lg text-xs font-mono py-4">
+							Shot on Nikon Z50 II, Nikon D3400, and iPhone 15 Pro Max.
+							<br></br>
+							Role: DP and Editor.
+						</p>
+					</div>
+				</div>
+
+				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
+					<iframe
 						src="https://drive.google.com/file/d/1rYkSlknXqrEp9RahYo6jX6x_GfLdRKxE/preview"
 						frameBorder="0"
 						className="w-full aspect-video rounded-t-lg"
