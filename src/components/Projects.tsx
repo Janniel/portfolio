@@ -199,7 +199,7 @@ export default function Projects() {
 			<div className="container grid grid-cols-1 lg:grid-cols-2 gap-7 px-12">
 				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
 					<iframe
-						src="https://drive.google.com/file/d/1FqHxOR5m53gVUgKR0A3vl7urS0IqrwaH/preview"
+						src="https://www.youtube.com/embed/09Su0GJD7Gg"
 						frameBorder="0"
 						className="w-full aspect-video rounded-t-lg"
 						allow="autoPlay"
@@ -220,7 +220,7 @@ export default function Projects() {
 
 				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
 					<iframe
-						src="https://drive.google.com/file/d/1rYkSlknXqrEp9RahYo6jX6x_GfLdRKxE/preview"
+						src="https://youtube.com/embed/US82EtwOuB0"
 						frameBorder="0"
 						className="w-full aspect-video rounded-t-lg"
 						allow="autoPlay"
@@ -240,7 +240,7 @@ export default function Projects() {
 
 				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
 					<iframe
-						src="https://drive.google.com/file/d/1bAYNWUGc1UQn_Uod3XFT8Ur85lcisWGq/preview"
+						src="https://youtube.com/embed/ilpsmRjIIh0"
 						frameBorder="0"
 						className="w-full aspect-video rounded-t-lg"
 						allow="autoPlay"
@@ -260,7 +260,7 @@ export default function Projects() {
 
 				<div className="max-w container shadow-2xl bg-my-black hover:scale-[1.03] duration-200">
 					<iframe
-						src="https://drive.google.com/file/d/1TGTnxhoQGOeuCmvM3f_ZjmlhS4ozS3fP/preview"
+						src="https://youtube.com/embed/3N9qbi-tSbo"
 						frameBorder="0"
 						className="w-full aspect-video rounded-t-lg"
 						allow="autoPlay"
